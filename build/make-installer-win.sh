@@ -16,7 +16,7 @@ cd "$(dirname "$0")"/..
 
 ROOT="$(pwd -W 2>/dev/null || pwd)"
 VERSION="$(sed -n 's/^pkgver=//p' PKGBUILD | head -1)"
-VERSION="${VERSION:-0.1.1}"
+VERSION="${VERSION:-0.1.2}"
 
 STAGE="$(cd .. && pwd -W 2>/dev/null || pwd)/artifacts/installer"
 BUNDLE="$STAGE/rizumu-win-x64"
