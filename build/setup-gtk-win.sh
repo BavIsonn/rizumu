@@ -26,7 +26,9 @@ if [ ! -d "$MSYS" ]; then
   echo "Downloading MSYS2 base..."
   curl -sSL -o msys2-base.tar.xz https://repo.msys2.org/distrib/msys2-x86_64-latest.tar.xz
   echo "Extracting..."
-  /c/WINDOWS/system32/tar.exe -xf msys2-base.tar.xz
+  # /c/WINDOWS/system32/tar.exe -xf msys2-base.tar.xz
+  tar -xvf msys2-base.tar.xz
+
   rm -f msys2-base.tar.xz
 fi
 
